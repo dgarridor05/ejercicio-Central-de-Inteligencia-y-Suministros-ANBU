@@ -1,0 +1,373 @@
+.anbu-shell {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-primary);
+  overflow: hidden;
+}
+
+.sidebar-panel {
+  width: 250px;
+  background-color: #070707;
+  border-right: 1px solid #141414;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1.25rem;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #141414;
+}
+
+.brand-crest {
+  width: 38px;
+  height: 38px;
+  background-color: rgba(204, 0, 0, 0.1);
+  border: 1px solid rgba(204, 0, 0, 0.4);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  box-shadow: 0 0 6px rgba(204, 0, 0, 0.2);
+}
+
+.brand-text h1 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--text-high);
+}
+
+.brand-text p {
+  font-size: 0.6rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: var(--color-primary);
+  margin-top: 0.1rem;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 2rem;
+  flex: 1;
+}
+
+.nav-section-title {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #444444;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.75rem;
+  color: var(--text-med);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-item:hover {
+  background-color: #121212;
+  color: var(--text-high);
+  border-color: #1e1e1e;
+}
+
+.nav-item.active {
+  background: rgba(204, 0, 0, 0.08);
+  border-color: rgba(204, 0, 0, 0.3);
+  color: var(--text-high);
+  font-weight: 600;
+}
+
+.nav-item.active .nav-icon {
+  text-shadow: 0 0 4px #cc0000;
+}
+
+.sidebar-footer {
+  border-top: 1px solid #141414;
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.commander-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.commander-avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #181818;
+  border: 1px solid #282828;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.commander-info {
+  min-width: 0;
+}
+
+.commander-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-high);
+}
+
+.commander-rank {
+  font-size: 0.6rem;
+  color: var(--text-low);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.security-status {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.65rem;
+  color: #555555;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.status-indicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-indicator.online {
+  background-color: var(--color-success);
+  box-shadow: 0 0 4px var(--color-success);
+}
+
+.main-console {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+}
+
+.console-header {
+  padding: 1.25rem 1.5rem;
+  background-color: #0b0b0b;
+  border-bottom: 1px solid #141414;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-welcome h1 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--text-high);
+}
+
+.header-welcome p {
+  font-size: 0.7rem;
+  color: var(--text-low);
+  margin-top: 0.15rem;
+}
+
+.header-meta {
+  display: flex;
+  gap: 1rem;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.meta-label {
+  font-size: 0.6rem;
+  color: #555555;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.meta-value {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #eaeaea;
+  margin-top: 0.1rem;
+}
+
+.workspace-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.content-section {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .anbu-shell {
+    flex-direction: column;
+  }
+  .sidebar-panel {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #141414;
+    padding: 1rem;
+  }
+  .sidebar-nav {
+    display: none;
+  }
+  .sidebar-footer {
+    display: none;
+  }
+  .console-header {
+    padding: 1rem;
+  }
+  .header-meta {
+    display: none;
+  }
+}
+
+@media print {
+  .sidebar-panel, 
+  .console-header, 
+  .table-toolbar, 
+  .filters-panel, 
+  .paginator, 
+  .actions-col, 
+  .dashboard-header-bar,
+  .kpis-grid,
+  .charts-grid,
+  .modal-overlay {
+    display: none !important;
+  }
+
+  .anbu-shell {
+    height: auto !important;
+    width: auto !important;
+    display: block !important;
+    background-color: #ffffff !important;
+  }
+
+  .main-console {
+    display: block !important;
+    width: 100% !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .workspace-content {
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    height: auto !important;
+  }
+
+  #inventario::before {
+    content: "REPORTE OFICIAL - CENTRAL DE SUMINISTROS ANBU";
+    display: block;
+    font-family: 'Helvetica', Arial, sans-serif;
+    font-size: 16pt;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 5px;
+    text-align: center;
+  }
+
+  #inventario::after {
+    content: "Documento oficial generado por la Central de Inteligencia. Se requiere autorización de Kage para divulgar. Clasificación: RANGO S.";
+    display: block;
+    font-family: 'Helvetica', Arial, sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    color: #777777;
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  .anbu-table-container {
+    border: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .table-responsive {
+    border: 1px solid #000000 !important;
+    overflow: visible !important;
+  }
+
+  .anbu-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9pt !important;
+  }
+
+  .anbu-table th {
+    background-color: #e5e5e5 !important;
+    color: #000000 !important;
+    border-bottom: 1px solid #000000 !important;
+    font-weight: bold !important;
+    padding: 5px !important;
+  }
+
+  .anbu-table td {
+    border-bottom: 1px solid #e5e5e5 !important;
+    color: #000000 !important;
+    padding: 5px !important;
+    background-color: #ffffff !important;
+  }
+
+  .anbu-table tr:nth-child(even) td {
+    background-color: #f9f9f9 !important;
+  }
+
+  .anbu-table tr.stock-critico td {
+    background-color: #ffe6e6 !important;
+    border-left: 3px solid #ff0000 !important;
+    font-weight: bold !important;
+  }
+
+  .cat-pill, .badge {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+  }
+}

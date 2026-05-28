@@ -1,0 +1,66 @@
+<div class="anbu-shell">
+  <aside class="sidebar-panel">
+    <div class="brand">
+      <div class="brand-crest">
+        <span class="crest-symbol">👺</span>
+      </div>
+      <div class="brand-text">
+        <h1>ANBU HQ</h1>
+        <p>CONTROL DE SUMINISTROS</p>
+      </div>
+    </div>
+    
+    <nav class="sidebar-nav">
+      <div class="nav-section-title">SECCIONES TÁCTICAS</div>
+      <a href="#dashboard" class="nav-item active">
+        <span class="nav-icon">📊</span> Telemetría Táctica
+      </a>
+      <a href="#inventario" class="nav-item">
+        <span class="nav-icon">📦</span> Arsenal y Registro
+      </a>
+    </nav>
+    
+    <div class="sidebar-footer">
+      <div class="commander-profile">
+        <div class="commander-avatar">👁️</div>
+        <div class="commander-info">
+          <div class="commander-name">Cmdt. Hatake</div>
+          <div class="commander-rank">Fuerzas Especiales ANBU</div>
+        </div>
+      </div>
+      <div class="security-status">
+        <span class="status-indicator online"></span>
+        Conexión Cifrada
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-console">
+    <header class="console-header">
+      <div class="header-welcome">
+        <h1>SISTEMA DE INTELIGENCIA DE RECURSOS - CLAN ANBU</h1>
+        <p>Sincronización en tiempo real de armamento, sigilo y suministros de rango S</p>
+      </div>
+      <div class="header-meta">
+        <div class="meta-item">
+          <span class="meta-label">BÚNKER S-04</span>
+          <span class="meta-value font-mono">OPERATIVO</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">SELLO DE SEGURIDAD</span>
+          <span class="meta-value glow-green">ACTIVO</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace-content">
+      <section id="dashboard" class="content-section">
+        <app-dashboard></app-dashboard>
+      </section>
+
+      <section id="inventario" class="content-section">
+        <app-inventario-tabla></app-inventario-tabla>
+      </section>
+    </div>
+  </main>
+</div>
